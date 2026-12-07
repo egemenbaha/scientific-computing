@@ -1,0 +1,47 @@
+{
+  "epochs": 100,
+  "training_seconds": 5.031631583000035,
+  "versions": {
+    "numpy": "2.3.5",
+    "torch": "2.15.0+cpu"
+  },
+  "random_points": {
+    "point_count": 5000,
+    "mae_m": 0.010352607816457748,
+    "rmse_m": 0.01842915639281273,
+    "max_error_m": 0.8265724778175354
+  },
+  "original_demo_trajectory": {
+    "mae_m": 0.010897365398705006,
+    "rmse_m": 0.013340207748115063,
+    "max_error_m": 0.03314980864524841
+  },
+  "in_range_validation": {
+    "mae_m": 0.009558925405144691,
+    "rmse_m": 0.012120218016207218,
+    "max_error_m": 0.0556538924574852,
+    "trajectory_count": 64,
+    "points_per_trajectory": 301,
+    "worst_trajectory_rmse_m": 0.022656699642539024,
+    "worst_trajectory_parameters": {
+      "m_kg": 0.5881028175354004,
+      "c_ns_per_m": 0.35076186060905457,
+      "k_n_per_m": 3.9202582836151123
+    },
+    "max_initial_displacement_error_m": 0.054962873458862305
+  },
+  "in_range_test": {
+    "mae_m": 0.010363698936998844,
+    "rmse_m": 0.014280670322477818,
+    "max_error_m": 0.2846032381057739,
+    "trajectory_count": 64,
+    "points_per_trajectory": 301,
+    "worst_trajectory_rmse_m": 0.048191335052251816,
+    "worst_trajectory_parameters": {
+      "m_kg": 0.5756884217262268,
+      "c_ns_per_m": 0.22811079025268555,
+      "k_n_per_m": 4.367582321166992
+    },
+    "max_initial_displacement_error_m": 0.06143832206726074
+  }
+}

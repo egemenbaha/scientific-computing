@@ -10,3 +10,6 @@ dist/
 *.out
 .cache/
 .ipynb_checkpoints/
+
+experiment-output/
+focused-output/
